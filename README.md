@@ -25,5 +25,5 @@ Please note this is a Kaggle dataset and is 'Powered by TfL Open Data'.
 
 - Fit random forest using the same three date splits and scores as linear regression.
 - Add the dense TensorFlow/Keras regressor suggested in the checkpoint feedback. Add its dependency when the network is ready to run.
-- For each model, compare calendar inputs with calendar plus weather. Record the feature set, settings, seed where applicable and per-fold scores.
+- Use the same three date splits to measure how much recorded weather helps each model. Save the feature sets, model settings, any random seeds and the scores for each split so we can rerun the comparison.
 - Once the choices are settled, evaluate on the reserved period and inspect errors by hour and weekday or weekend.
