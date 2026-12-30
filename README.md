@@ -3,7 +3,7 @@
 Can weather improve estimates of recorded hourly London bike hires beyond calendar information?
 
 We will compare linear regression, random forest regression and a small dense neural network against two simple baselines.
-The target, `cnt`, is the recorded number of hires starting in an hour. The weather variables describe conditions during that hour. An advance forecast would need weather information available at the time of prediction.
+The target, `cnt`, is the recorded number of hires starting in an hour. The weather variables describe conditions during that hour. An advance forecast would need weather information available at the time of prediction.`t1` is the measured air temperature, and `t2` is the feels-like temperature. Both are given in degrees Celsius (°C).
 
 ## Run the notebook
 
@@ -19,11 +19,3 @@ Please note this is a Kaggle dataset and is 'Powered by TfL Open Data'.
    ```
 
 3. Open [01_data_and_baselines.ipynb](notebooks/01_data_and_baselines.ipynb) and choose **Run All**. The notebook checks the CSV, plots hourly hires and compares both baselines with linear regression on the same dates. It runs calendar-only and calendar-plus-weather versions and tests adding temperature squared.
-
-
-## Next experiments
-
-- Fit random forest using the same three date splits and scores as linear regression.
-- Add the dense TensorFlow/Keras regressor suggested in the checkpoint feedback. Add its dependency when the network is ready to run.
-- Use the same three date splits to measure how much recorded weather helps each model. Save the feature sets, model settings, any random seeds and the scores for each split so we can rerun the comparison.
-- Once the choices are settled, evaluate on the reserved period and inspect errors by hour and weekday or weekend.
