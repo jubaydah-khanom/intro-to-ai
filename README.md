@@ -10,7 +10,7 @@ The target, `cnt`, is the recorded number of hires starting in an hour. The weat
 1. If `data/raw/london_merged.csv` is missing, download [Mavrodiev's London Bike Sharing dataset (2019)](https://www.kaggle.com/datasets/hmavrodiev/london-bike-sharing-dataset) and extract the CSV into `data/raw/`. Keep that folder local.
 Please note this is a Kaggle dataset and is 'Powered by TfL Open Data'.
 
-2. From the repository folder, create an environment with Python 3.12 and start Jupyter using PowerShell. If the environment and dependencies are already installed, run only the last command.
+2. From the repository folder, create an environment with Python 3.12 or 3.14 and start Jupyter using PowerShell. If the environment and dependencies are already installed, run only the last command.
 
    ```powershell
    python -m venv .venv
