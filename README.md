@@ -18,4 +18,14 @@ Please note this is a Kaggle dataset and is 'Powered by TfL Open Data'.
    .\.venv\Scripts\python.exe -m notebook
    ```
 
+   **TensorFlow for [notebook 04](notebooks/04_neural_networks.ipynb)**
+
+   Before running the neural network for the first time, run this command in a temporary cell at the top of the notebook. It installs TensorFlow in the Python environment the notebook is using.
+
+   ```python
+   %pip install tensorflow==2.22.0
+   ```
+
+   Once the installation finishes, delete the temporary cell, restart the kernel and select **Run All**.
+
 3. Open [01_data_and_baselines.ipynb](notebooks/01_data_and_baselines.ipynb) and choose **Run All**. The notebook checks the CSV, plots hourly hires and compares both baselines with linear regression on the same dates. It runs calendar-only and calendar-plus-weather versions and tests adding temperature squared.
